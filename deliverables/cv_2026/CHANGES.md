@@ -4,7 +4,7 @@ Source: `Mohammad_Alkhatib_CV___2026.docx` (user upload, Dec 2026).
 
 ## Edits made in the CV
 1. **Photo** – circular 0.98" headshot (navy suit, same image as the Gravatar set) anchored top-right of the header, text wraps left.
-2. **Education › IE Business School** – GPA line de-highlighted and reworded, and the Coursework line expanded to all 47 IE courses (full names) plus the Capstone, with an added NVIDIA Deep Learning Institute line:
+2. **Education › IE Business School** – GPA line de-highlighted and reworded, and the Coursework line condensed to a 5-line themed summary (Strategy & Transformation, Data & AI, Business Foundations, Module 4 incl. Capstone) plus a one-line NVIDIA Deep Learning Institute entry:
    `Final GPA 3.91 / 4.00 | Dean's List Honors | Rank 1 – Best Student Award.`
 3. **Certifications › IE Business School** – replaced "22 completed courses" with
    `47 certified courses completed (2023–2026), Final GPA 3.91 / 4.00 — Honors grade in 40+ courses:` followed by four grouped bullets
